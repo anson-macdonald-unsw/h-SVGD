@@ -1,0 +1,14 @@
+name: h-svgd-torch
+channels:
+  - conda-forge
+dependencies:
+  - python=3.9
+  - pip:
+    - ipykernel
+    - seaborn
+    - tqdm
+    - pandas
+    - scikit-learn
+    - scipy
+    - torch
+    - torchvision
